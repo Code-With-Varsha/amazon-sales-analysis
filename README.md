@@ -37,6 +37,10 @@ Amazon sales data with order details, category, amount, status, fulfilment type,
 ## File
 - `Amazon_analysis.sql` - All SQL queries used in this project
 
- ## Dashboard
+## Dashboard
 
 ![Dashboard](Screenshot%202026-12-30%20103621.png)
+
+## Excel Dashboard
+
+![Excel Dashboard](Screenshot%202026-12-29%20092737.png)
